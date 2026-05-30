@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^powershell -NoProfile -Command 'Invoke-RestMethod -Uri \"http://localhost:8080/api/productos\" -Method GET \\| ConvertTo-Json'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
